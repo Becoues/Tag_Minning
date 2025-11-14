@@ -1,0 +1,37 @@
+seed: 42
+version: 1.4
+
+# 目标规模控制（靠 df 与合并阈值）
+target_vocab_size: 30000
+
+# 预处理
+lowercase: true
+strip_punct: true
+lemmatize_english: true
+keep_digits: true
+min_token_len: 2
+max_ngram: 3     # 1~3gram
+
+# 候选短语筛选
+min_df: 10       # 每个候选短语至少出现在 10 个不同项目（提高以增加标签覆盖率）
+max_df_ratio: 0.6
+pmi_min: 2.0     # 可先不开启（设为 0.0），上线再逐步加严
+tfidf_topk_per_doc: 20
+
+# 同义/变体合并
+string_sim_threshold: 0.95     # Jaro-Winkler / Levenshtein 归一（大幅提高阈值，拒绝字母拼写相似性）
+semantic_cos_threshold: 0.25   # 层次聚类/合并阈值（稍微放宽，让更多相似标签合并，增加覆盖率）
+prefer_shorter_canonical: true # canonical 选择策略：也可选 df 最大
+
+# 项目打标
+exact_match: true
+ann_topk: 20
+semantic_cos_accept: 0.45      # 语义命中的接受阈值（进一步降低，让更多项目匹配到相同标签）
+per_project_min_tags: 5
+per_project_max_tags: 8
+backfill_use_parents: true
+
+# 可视化
+topN: 50
+hist_bins: [1,2,5,10,20,50,100,100000]
+
