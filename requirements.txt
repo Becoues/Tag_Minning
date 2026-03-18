@@ -1,21 +1,19 @@
-ipykernel>=6.0
-jupyterlab>=4.0
+# Core
 numpy>=1.26
 pandas>=2.0
-matplotlib>=3.8
-seaborn>=0.13
 scikit-learn>=1.4
 pyyaml>=6.0
-python-dotenv>=1.0
-# 项目打标系统依赖
 tqdm>=4.65
-langid>=1.1.6
+
+# NLP & Embeddings
 sentence-transformers>=2.2.0
 faiss-cpu>=1.7.4
+langid>=1.1.6
 python-Levenshtein>=0.21.0
 spacy>=3.5.0
-jieba>=0.42
-requests>=2.31.0
-nltk>=3.8
 
+# Visualization & Dashboard
+plotly>=5.0
 
+# Testing
+pytest>=7.0

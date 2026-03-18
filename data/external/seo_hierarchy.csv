@@ -1,0 +1,1479 @@
+child,parent
+wizard,character
+wizard,fantasy character
+dragon,creature
+dragon,fantasy creature
+creature,fantasy creature
+geisha,character
+geisha,female character
+samurai,character
+samurai,warrior
+statue,statue model
+figurine,figurine model
+knight,character
+knight,medieval character
+warrior,character
+princess,character
+princess,female character
+pirate,character
+ninja,character
+cowboy,character
+astronaut,character
+astronaut,sci-fi character
+soldier,character
+soldier,military character
+elf,character
+elf,fantasy character
+dwarf,character
+dwarf,fantasy character
+orc,character
+orc,fantasy character
+goblin,creature
+goblin,fantasy creature
+troll,creature
+troll,fantasy creature
+demon,creature
+demon,fantasy creature
+zombie,character
+zombie,undead
+skeleton,undead
+vampire,character
+vampire,horror character
+werewolf,creature
+werewolf,horror creature
+ghost,horror character
+phoenix,creature
+phoenix,mythical creature
+griffin,creature
+griffin,mythical creature
+unicorn,creature
+unicorn,mythical creature
+car,vehicle
+truck,vehicle
+motorcycle,vehicle
+bicycle,vehicle
+airplane,vehicle
+airplane,aircraft
+helicopter,vehicle
+helicopter,aircraft
+spaceship,vehicle
+spaceship,sci-fi vehicle
+boat,vehicle
+boat,watercraft
+ship,vehicle
+ship,watercraft
+submarine,vehicle
+submarine,watercraft
+tank,vehicle
+tank,military vehicle
+chair,furniture
+table,furniture
+desk,furniture
+bed,furniture
+sofa,furniture
+lamp,furniture
+lamp,lighting
+shelf,furniture
+cabinet,furniture
+throne,furniture
+throne,medieval furniture
+sword,weapon
+gun,weapon
+rifle,weapon
+rifle,firearm
+pistol,weapon
+pistol,firearm
+axe,weapon
+dagger,weapon
+bow,weapon
+spear,weapon
+hammer,weapon
+mace,weapon
+staff,weapon
+wand,weapon
+wand,magic weapon
+knife,weapon
+katana,weapon
+katana,japanese weapon
+shield,armor
+helmet,armor
+castle,architecture
+castle,medieval architecture
+house,architecture
+building,architecture
+temple,architecture
+temple,ancient architecture
+church,architecture
+church,religious architecture
+cathedral,architecture
+cathedral,religious architecture
+skyscraper,architecture
+tower,architecture
+bridge,architecture
+ruins,architecture
+ruins,ancient architecture
+dungeon,architecture
+dungeon,fantasy environment
+lighthouse,architecture
+windmill,architecture
+dog,animal
+cat,animal
+horse,animal
+wolf,animal
+bear,animal
+eagle,animal
+eagle,bird
+snake,animal
+snake,reptile
+fish,animal
+fish,sea creature
+shark,animal
+shark,sea creature
+whale,animal
+whale,sea creature
+dinosaur,animal
+dinosaur,prehistoric creature
+spider,animal
+spider,arachnid
+scorpion,animal
+scorpion,arachnid
+beetle,animal
+beetle,insect
+butterfly,animal
+butterfly,insect
+tree,plant
+tree,nature
+flower,plant
+flower,nature
+grass,plant
+grass,nature
+bush,plant
+cactus,plant
+mushroom,plant
+mushroom,nature
+rock,environment
+mountain,environment
+mountain,landscape
+crystal,environment
+crystal,mineral
+coral reef,environment
+coral reef,sea environment
+robot,sci-fi
+mech,sci-fi
+mech,robot
+exoskeleton,sci-fi
+exoskeleton,armor
+drone,sci-fi
+drone,robot
+space station,sci-fi
+space station,architecture
+satellite,sci-fi
+rocket,sci-fi
+rocket,space vehicle
+crown,accessory
+crown,jewelry
+ring,jewelry
+necklace,jewelry
+bracelet,jewelry
+amulet,jewelry
+amulet,magic item
+pendant,jewelry
+earring,jewelry
+gem,jewelry
+gemstone,jewelry
+skull,prop
+mask,prop
+mask,accessory
+potion,prop
+potion,fantasy prop
+chest,prop
+barrel,prop
+book,prop
+scroll,prop
+scroll,fantasy prop
+candle,prop
+lantern,prop
+lantern,lighting
+torch,prop
+cauldron,prop
+cauldron,fantasy prop
+coin,prop
+key,prop
+compass,prop
+telescope,prop
+globe,prop
+clock,prop
+mirror,prop
+trophy,prop
+guitar,musical instrument
+drum,musical instrument
+piano,musical instrument
+violin,musical instrument
+monitor,electronics
+keyboard,electronics
+phone,electronics
+camera,electronics
+television,electronics
+laptop,electronics
+tent,prop
+tent,outdoor prop
+flag,prop
+banner,prop
+sign,prop
+streetlight,prop
+streetlight,urban prop
+bench,prop
+bench,urban furniture
+fountain,architecture
+fountain,urban prop
+archer,character
+archer,medieval character
+assassin,character
+assassin,fantasy character
+paladin,character
+paladin,fantasy character
+berserker,character
+berserker,warrior
+monk,character
+monk,martial arts character
+cleric,character
+cleric,fantasy character
+necromancer,character
+necromancer,dark magic character
+sorcerer,character
+sorcerer,magic character
+witch,character
+witch,magic character
+warlock,character
+warlock,dark magic character
+shaman,character
+shaman,tribal character
+ranger,character
+ranger,fantasy character
+rogue,character
+rogue,fantasy character
+bard,character
+bard,fantasy character
+gladiator,character
+gladiator,roman character
+centurion,character
+centurion,roman character
+viking,character
+viking,norse character
+pharaoh,character
+pharaoh,egyptian character
+emperor,character
+emperor,royal character
+king,character
+king,royal character
+queen,character
+queen,royal character
+goddess,character
+goddess,divine character
+angel,character
+angel,divine character
+cherub,character
+cherub,divine creature
+fairy,creature
+fairy,fantasy creature
+mermaid,creature
+mermaid,fantasy creature
+siren,creature
+siren,mythical creature
+minotaur,creature
+minotaur,mythical creature
+centaur,creature
+centaur,mythical creature
+harpy,creature
+harpy,mythical creature
+hydra,creature
+hydra,mythical creature
+kraken,creature
+kraken,sea monster
+cerberus,creature
+cerberus,mythical creature
+chimera,creature
+chimera,mythical creature
+basilisk,creature
+basilisk,mythical creature
+wyvern,creature
+wyvern,dragon
+golem,creature
+golem,fantasy construct
+gargoyle,creature
+gargoyle,gothic creature
+titan,creature
+titan,mythical creature
+cyclops,creature
+cyclops,mythical creature
+medusa,creature
+medusa,mythical creature
+pegasus,creature
+pegasus,mythical creature
+sphinx,creature
+sphinx,mythical creature
+yeti,creature
+yeti,cryptid
+wendigo,creature
+wendigo,horror creature
+banshee,creature
+banshee,undead
+wraith,creature
+wraith,undead
+lich,creature
+lich,undead
+imp,creature
+imp,fantasy creature
+succubus,creature
+succubus,fantasy creature
+ogre,creature
+ogre,fantasy creature
+giant,creature
+giant,fantasy creature
+treant,creature
+treant,nature creature
+elemental,creature
+elemental,fantasy creature
+slime,creature
+slime,fantasy creature
+lion,animal
+lion,mammal
+tiger,animal
+tiger,mammal
+panther,animal
+panther,mammal
+leopard,animal
+leopard,mammal
+cheetah,animal
+cheetah,mammal
+fox,animal
+fox,mammal
+deer,animal
+deer,mammal
+elk,animal
+elk,mammal
+moose,animal
+moose,mammal
+rabbit,animal
+rabbit,mammal
+squirrel,animal
+squirrel,mammal
+raccoon,animal
+raccoon,mammal
+owl,animal
+owl,bird
+parrot,animal
+parrot,bird
+crow,animal
+crow,bird
+raven,animal
+raven,bird
+penguin,animal
+penguin,bird
+flamingo,animal
+flamingo,bird
+swan,animal
+swan,bird
+peacock,animal
+peacock,bird
+pelican,animal
+pelican,bird
+seagull,animal
+seagull,bird
+hawk,animal
+hawk,bird
+falcon,animal
+falcon,bird
+vulture,animal
+vulture,bird
+robin,animal
+robin,bird
+hummingbird,animal
+hummingbird,bird
+dove,animal
+dove,bird
+pigeon,animal
+pigeon,bird
+rooster,animal
+rooster,bird
+chicken,animal
+chicken,bird
+duck,animal
+duck,bird
+goose,animal
+goose,bird
+turkey,animal
+turkey,bird
+pig,animal
+pig,mammal
+cow,animal
+cow,mammal
+bull,animal
+bull,mammal
+sheep,animal
+sheep,mammal
+goat,animal
+goat,mammal
+donkey,animal
+donkey,mammal
+camel,animal
+camel,mammal
+elephant,animal
+elephant,mammal
+giraffe,animal
+giraffe,mammal
+zebra,animal
+zebra,mammal
+rhino,animal
+rhino,mammal
+hippo,animal
+hippo,mammal
+gorilla,animal
+gorilla,mammal
+monkey,animal
+monkey,mammal
+chimpanzee,animal
+chimpanzee,mammal
+orangutan,animal
+orangutan,mammal
+panda,animal
+panda,mammal
+koala,animal
+koala,mammal
+kangaroo,animal
+kangaroo,mammal
+sloth,animal
+sloth,mammal
+hedgehog,animal
+hedgehog,mammal
+hamster,animal
+hamster,mammal
+mouse,animal
+mouse,mammal
+rat,animal
+rat,mammal
+ferret,animal
+ferret,mammal
+otter,animal
+otter,mammal
+beaver,animal
+beaver,mammal
+seal,animal
+seal,marine mammal
+walrus,animal
+walrus,marine mammal
+polar bear,animal
+polar bear,mammal
+dolphin,animal
+dolphin,marine mammal
+octopus,animal
+octopus,sea creature
+squid,animal
+squid,sea creature
+jellyfish,animal
+jellyfish,sea creature
+seahorse,animal
+seahorse,sea creature
+starfish,animal
+starfish,sea creature
+turtle,animal
+turtle,reptile
+tortoise,animal
+tortoise,reptile
+crocodile,animal
+crocodile,reptile
+alligator,animal
+alligator,reptile
+lizard,animal
+lizard,reptile
+chameleon,animal
+chameleon,reptile
+iguana,animal
+iguana,reptile
+gecko,animal
+gecko,reptile
+frog,animal
+frog,amphibian
+toad,animal
+toad,amphibian
+salamander,animal
+salamander,amphibian
+stingray,animal
+stingray,sea creature
+manta ray,animal
+manta ray,sea creature
+lobster,animal
+lobster,crustacean
+crab,animal
+crab,crustacean
+shrimp,animal
+shrimp,crustacean
+snail,animal
+snail,mollusc
+ant,animal
+ant,insect
+bee,animal
+bee,insect
+wasp,animal
+wasp,insect
+dragonfly,animal
+dragonfly,insect
+ladybug,animal
+ladybug,insect
+moth,animal
+moth,insect
+caterpillar,animal
+caterpillar,insect
+centipede,animal
+centipede,insect
+mantis,animal
+mantis,insect
+grasshopper,animal
+grasshopper,insect
+firefly,animal
+firefly,insect
+worm,animal
+worm,invertebrate
+sedan,vehicle
+sedan,car
+coupe,vehicle
+coupe,car
+convertible,vehicle
+convertible,car
+suv,vehicle
+suv,car
+van,vehicle
+minivan,vehicle
+bus,vehicle
+ambulance,vehicle
+ambulance,emergency vehicle
+fire truck,vehicle
+fire truck,emergency vehicle
+police car,vehicle
+police car,emergency vehicle
+taxi,vehicle
+taxi,car
+limousine,vehicle
+limousine,car
+sports car,vehicle
+sports car,car
+race car,vehicle
+race car,car
+muscle car,vehicle
+muscle car,car
+pickup truck,vehicle
+pickup truck,truck
+dump truck,vehicle
+dump truck,truck
+tractor,vehicle
+tractor,farm vehicle
+bulldozer,vehicle
+bulldozer,construction vehicle
+excavator,vehicle
+excavator,construction vehicle
+forklift,vehicle
+forklift,industrial vehicle
+loader,vehicle
+loader,construction vehicle
+steamroller,vehicle
+steamroller,construction vehicle
+cement mixer,vehicle
+cement mixer,construction vehicle
+train,vehicle
+train,locomotive
+locomotive,vehicle
+freight car,vehicle
+freight car,train
+subway,vehicle
+subway,urban transport
+tram,vehicle
+tram,urban transport
+monorail,vehicle
+monorail,urban transport
+fighter jet,vehicle
+fighter jet,military aircraft
+bomber,vehicle
+bomber,military aircraft
+cargo plane,vehicle
+cargo plane,aircraft
+biplane,vehicle
+biplane,vintage aircraft
+seaplane,vehicle
+seaplane,aircraft
+glider,vehicle
+glider,aircraft
+hot air balloon,vehicle
+hot air balloon,aircraft
+zeppelin,vehicle
+zeppelin,airship
+sailboat,vehicle
+sailboat,watercraft
+yacht,vehicle
+yacht,watercraft
+cruise ship,vehicle
+cruise ship,watercraft
+cargo ship,vehicle
+cargo ship,watercraft
+tugboat,vehicle
+tugboat,watercraft
+kayak,vehicle
+kayak,watercraft
+jet ski,vehicle
+jet ski,watercraft
+hovercraft,vehicle
+hovercraft,watercraft
+aircraft carrier,vehicle
+aircraft carrier,military vessel
+destroyer,vehicle
+destroyer,military vessel
+battleship,vehicle
+battleship,military vessel
+pirate ship,vehicle
+pirate ship,watercraft
+gondola,vehicle
+gondola,watercraft
+ferry,vehicle
+ferry,watercraft
+speedboat,vehicle
+speedboat,watercraft
+atv,vehicle
+snowmobile,vehicle
+snowmobile,winter vehicle
+scooter,vehicle
+skateboard,vehicle
+chariot,vehicle
+chariot,ancient vehicle
+stagecoach,vehicle
+stagecoach,vintage vehicle
+rickshaw,vehicle
+rickshaw,asian vehicle
+horse carriage,vehicle
+horse carriage,carriage
+sleigh,vehicle
+sleigh,winter vehicle
+ufo,vehicle
+ufo,sci-fi vehicle
+starfighter,vehicle
+starfighter,sci-fi vehicle
+cruiser,vehicle
+cruiser,sci-fi vehicle
+battlecruiser,vehicle
+battlecruiser,sci-fi vehicle
+shuttle,vehicle
+shuttle,spacecraft
+galleon,vehicle
+galleon,sailing vessel
+longship,vehicle
+longship,viking ship
+sofa bed,furniture
+armchair,furniture
+recliner,furniture
+stool,furniture
+bar stool,furniture
+ottoman,furniture
+bookshelf,furniture
+wardrobe,furniture
+dresser,furniture
+nightstand,furniture
+coffee table,furniture
+dining table,furniture
+console table,furniture
+vanity,furniture
+filing cabinet,furniture
+cupboard,furniture
+sideboard,furniture
+tv stand,furniture
+wine rack,furniture
+coat rack,furniture
+chandelier,lighting
+chandelier,furniture
+pendant light,lighting
+floor lamp,lighting
+table lamp,lighting
+sconce,lighting
+ceiling fan,furniture
+ceiling fan,electrical
+fireplace,furniture
+fireplace,interior
+rug,decoration
+rug,interior
+carpet,decoration
+carpet,interior
+curtain,decoration
+curtain,interior
+tapestry,decoration
+tapestry,interior
+cushion,furniture
+cushion,decoration
+pillow,furniture
+hammock,furniture
+hammock,outdoor furniture
+rocking chair,furniture
+rocking chair,chair
+swing chair,furniture
+swing chair,chair
+lounge chair,furniture
+lounge chair,chair
+dining chair,furniture
+dining chair,chair
+office chair,furniture
+office chair,chair
+gaming chair,furniture
+gaming chair,chair
+bathtub,bathroom
+bathtub,fixture
+toilet,bathroom
+toilet,fixture
+sink,bathroom
+sink,fixture
+shower,bathroom
+shower,fixture
+faucet,bathroom
+faucet,fixture
+oven,kitchen appliance
+oven,appliance
+stove,kitchen appliance
+stove,appliance
+refrigerator,kitchen appliance
+refrigerator,appliance
+dishwasher,kitchen appliance
+dishwasher,appliance
+microwave,kitchen appliance
+microwave,appliance
+toaster,kitchen appliance
+toaster,appliance
+blender,kitchen appliance
+blender,appliance
+coffee maker,kitchen appliance
+coffee maker,appliance
+kettle,kitchenware
+pot,kitchenware
+pan,kitchenware
+wok,kitchenware
+plate,tableware
+bowl,tableware
+cup,tableware
+mug,tableware
+glass,tableware
+goblet,tableware
+goblet,medieval tableware
+chalice,tableware
+chalice,medieval tableware
+fork,tableware
+spoon,tableware
+chopsticks,tableware
+cutting board,kitchenware
+vase,decoration
+jar,kitchenware
+basket,prop
+tray,kitchenware
+cake,food
+pie,food
+bread,food
+pizza,food
+burger,food
+sandwich,food
+sushi,food
+sushi,japanese food
+ramen,food
+ramen,japanese food
+dumpling,food
+dumpling,asian food
+taco,food
+taco,mexican food
+hot dog,food
+donut,food
+donut,pastry
+croissant,food
+croissant,pastry
+muffin,food
+muffin,pastry
+cookie,food
+cookie,pastry
+cupcake,food
+cupcake,pastry
+chocolate,food
+chocolate,dessert
+candy,food
+candy,dessert
+ice cream,food
+ice cream,dessert
+apple,food
+apple,fruit
+banana,food
+banana,fruit
+strawberry,food
+strawberry,fruit
+watermelon,food
+watermelon,fruit
+pineapple,food
+pineapple,fruit
+cherry,food
+cherry,fruit
+pumpkin,food
+pumpkin,vegetable
+wine bottle,prop
+wine bottle,beverage
+beer bottle,prop
+beer bottle,beverage
+cocktail,prop
+cocktail,beverage
+broadsword,weapon
+broadsword,sword
+longsword,weapon
+longsword,sword
+rapier,weapon
+rapier,sword
+scimitar,weapon
+scimitar,sword
+claymore,weapon
+claymore,sword
+saber,weapon
+saber,sword
+machete,weapon
+machete,blade
+cleaver,weapon
+cleaver,blade
+hatchet,weapon
+hatchet,axe
+battle axe,weapon
+battle axe,axe
+war hammer,weapon
+war hammer,hammer
+flail,weapon
+flail,blunt weapon
+morning star,weapon
+morning star,blunt weapon
+halberd,weapon
+halberd,polearm
+pike,weapon
+pike,polearm
+javelin,weapon
+javelin,polearm
+trident,weapon
+trident,polearm
+crossbow,weapon
+crossbow,ranged weapon
+longbow,weapon
+longbow,bow
+slingshot,weapon
+slingshot,ranged weapon
+shuriken,weapon
+shuriken,throwing weapon
+kunai,weapon
+kunai,throwing weapon
+nunchaku,weapon
+nunchaku,martial arts weapon
+bo staff,weapon
+bo staff,staff
+quarterstaff,weapon
+quarterstaff,staff
+scythe,weapon
+scythe,blade
+whip,weapon
+throwing knife,weapon
+throwing knife,throwing weapon
+glaive,weapon
+glaive,polearm
+tanto,weapon
+tanto,japanese weapon
+wakizashi,weapon
+wakizashi,japanese weapon
+nodachi,weapon
+nodachi,japanese weapon
+kukri,weapon
+kukri,blade
+tomahawk,weapon
+tomahawk,throwing weapon
+cutlass,weapon
+cutlass,sword
+gladius,weapon
+gladius,roman weapon
+buckler,armor
+buckler,shield
+tower shield,armor
+tower shield,shield
+round shield,armor
+round shield,shield
+chainmail,armor
+plate armor,armor
+leather armor,armor
+scale armor,armor
+cuirass,armor
+cuirass,body armor
+gauntlet,armor
+gauntlet,hand armor
+greave,armor
+greave,leg armor
+pauldron,armor
+pauldron,shoulder armor
+vambrace,armor
+vambrace,arm armor
+breastplate,armor
+breastplate,body armor
+gorget,armor
+gorget,neck armor
+visor,armor
+visor,head armor
+musket,weapon
+musket,firearm
+flintlock,weapon
+flintlock,firearm
+revolver,weapon
+revolver,firearm
+shotgun,weapon
+shotgun,firearm
+sniper rifle,weapon
+sniper rifle,firearm
+assault rifle,weapon
+assault rifle,firearm
+submachine gun,weapon
+submachine gun,firearm
+machine gun,weapon
+machine gun,firearm
+bazooka,weapon
+bazooka,heavy weapon
+gatling gun,weapon
+gatling gun,firearm
+ray gun,weapon
+ray gun,sci-fi weapon
+laser rifle,weapon
+laser rifle,sci-fi weapon
+plasma gun,weapon
+plasma gun,sci-fi weapon
+railgun,weapon
+railgun,sci-fi weapon
+minigun,weapon
+minigun,firearm
+flamethrower,weapon
+flamethrower,heavy weapon
+grenade launcher,weapon
+grenade launcher,heavy weapon
+rocket launcher,weapon
+rocket launcher,heavy weapon
+rose,flower
+rose,plant
+sunflower,flower
+sunflower,plant
+tulip,flower
+tulip,plant
+daisy,flower
+daisy,plant
+lily,flower
+lily,plant
+orchid,flower
+orchid,plant
+lotus,flower
+lotus,plant
+lavender,flower
+lavender,plant
+iris,flower
+iris,plant
+jasmine,flower
+jasmine,plant
+magnolia,flower
+magnolia,plant
+hibiscus,flower
+hibiscus,plant
+carnation,flower
+carnation,plant
+chrysanthemum,flower
+chrysanthemum,plant
+poppy,flower
+poppy,plant
+daffodil,flower
+daffodil,plant
+peony,flower
+peony,plant
+cherry blossom,flower
+cherry blossom,plant
+dandelion,flower
+dandelion,plant
+fern,plant
+fern,nature
+ivy,plant
+ivy,nature
+vine,plant
+vine,nature
+bamboo,plant
+bamboo,nature
+palm tree,tree
+palm tree,plant
+oak tree,tree
+oak tree,plant
+pine tree,tree
+pine tree,plant
+willow tree,tree
+willow tree,plant
+birch tree,tree
+birch tree,plant
+maple tree,tree
+maple tree,plant
+bonsai,plant
+bonsai,tree
+baobab,tree
+baobab,plant
+redwood,tree
+redwood,plant
+cypress,tree
+cypress,plant
+cedar,tree
+cedar,plant
+spruce,tree
+spruce,plant
+eucalyptus,tree
+eucalyptus,plant
+moss,plant
+moss,nature
+seaweed,plant
+seaweed,marine plant
+kelp,plant
+kelp,marine plant
+coral,nature
+coral,marine
+boulder,environment
+boulder,rock
+cliff,environment
+cliff,landscape
+canyon,environment
+canyon,landscape
+cave,environment
+cave,landscape
+volcano,environment
+volcano,landscape
+glacier,environment
+glacier,landscape
+iceberg,environment
+iceberg,nature
+sand dune,environment
+sand dune,landscape
+waterfall,environment
+waterfall,nature
+river,environment
+river,nature
+lake,environment
+lake,nature
+ocean,environment
+ocean,nature
+island,environment
+island,landscape
+oasis,environment
+oasis,landscape
+geyser,environment
+geyser,nature
+quartz,mineral
+quartz,crystal
+amethyst,mineral
+amethyst,gemstone
+diamond,mineral
+diamond,gemstone
+ruby,mineral
+ruby,gemstone
+sapphire,mineral
+sapphire,gemstone
+emerald,mineral
+emerald,gemstone
+topaz,mineral
+topaz,gemstone
+opal,mineral
+opal,gemstone
+jade,mineral
+jade,gemstone
+obsidian,mineral
+obsidian,crystal
+pearl,gemstone
+pearl,jewelry material
+onyx,mineral
+onyx,gemstone
+garnet,mineral
+garnet,gemstone
+lapis lazuli,mineral
+lapis lazuli,gemstone
+moonstone,mineral
+moonstone,gemstone
+aquamarine,mineral
+aquamarine,gemstone
+malachite,mineral
+malachite,gemstone
+pyrite,mineral
+gold nugget,mineral
+gold nugget,ore
+geode,mineral
+fossil,mineral
+fossil,prehistoric
+meteorite,mineral
+meteorite,space object
+cottage,architecture
+cottage,residential
+cabin,architecture
+cabin,residential
+villa,architecture
+villa,residential
+mansion,architecture
+mansion,residential
+palace,architecture
+palace,royal architecture
+fortress,architecture
+fortress,military architecture
+citadel,architecture
+citadel,military architecture
+keep,architecture
+keep,medieval architecture
+watchtower,architecture
+watchtower,medieval architecture
+gatehouse,architecture
+gatehouse,medieval architecture
+pyramid,architecture
+pyramid,ancient architecture
+obelisk,architecture
+obelisk,ancient architecture
+monolith,architecture
+monolith,ancient structure
+totem pole,architecture
+totem pole,cultural artifact
+shrine,architecture
+shrine,religious architecture
+pagoda,architecture
+pagoda,asian architecture
+mosque,architecture
+mosque,religious architecture
+synagogue,architecture
+synagogue,religious architecture
+monastery,architecture
+monastery,religious architecture
+abbey,architecture
+abbey,religious architecture
+chapel,architecture
+chapel,religious architecture
+crypt,architecture
+crypt,underground
+mausoleum,architecture
+mausoleum,burial
+tomb,architecture
+tomb,burial
+sarcophagus,prop
+sarcophagus,ancient artifact
+colosseum,architecture
+colosseum,ancient architecture
+amphitheater,architecture
+amphitheater,ancient architecture
+arena,architecture
+arena,entertainment
+stadium,architecture
+stadium,entertainment
+theater,architecture
+theater,entertainment
+museum,architecture
+museum,public building
+library,architecture
+library,public building
+school,architecture
+school,public building
+hospital,architecture
+hospital,public building
+prison,architecture
+prison,public building
+barracks,architecture
+barracks,military building
+armory,architecture
+armory,military building
+blacksmith,architecture
+blacksmith,medieval building
+tavern,architecture
+tavern,medieval building
+inn,architecture
+inn,medieval building
+bakery,architecture
+bakery,shop
+market stall,architecture
+market stall,medieval building
+shop,architecture
+warehouse,architecture
+warehouse,industrial building
+barn,architecture
+barn,farm building
+silo,architecture
+silo,farm building
+mill,architecture
+mill,medieval building
+sawmill,architecture
+sawmill,industrial building
+mine entrance,architecture
+mine entrance,industrial
+quarry,environment
+quarry,industrial
+well,architecture
+well,medieval structure
+aqueduct,architecture
+aqueduct,ancient structure
+dam,architecture
+dam,infrastructure
+dock,architecture
+dock,waterfront
+pier,architecture
+pier,waterfront
+harbor,architecture
+harbor,waterfront
+marina,architecture
+marina,waterfront
+hangar,architecture
+hangar,aviation building
+train station,architecture
+train station,transportation
+subway station,architecture
+subway station,transportation
+bus stop,architecture
+bus stop,urban
+parking garage,architecture
+parking garage,urban
+gas station,architecture
+gas station,urban
+power plant,architecture
+power plant,industrial
+factory,architecture
+factory,industrial
+water tower,architecture
+water tower,infrastructure
+radio tower,architecture
+radio tower,infrastructure
+wind turbine,architecture
+wind turbine,energy
+solar panel,prop
+solar panel,energy
+greenhouse,architecture
+greenhouse,garden
+garden,environment
+garden,nature
+park,environment
+park,urban
+playground,environment
+playground,urban
+cemetery,environment
+cemetery,graveyard
+maze,environment
+maze,dungeon
+labyrinth,environment
+labyrinth,dungeon
+throne room,interior
+throne room,fantasy environment
+treasure room,interior
+treasure room,fantasy environment
+wizard tower,architecture
+wizard tower,fantasy architecture
+enchanted forest,environment
+enchanted forest,fantasy environment
+crystal cave,environment
+crystal cave,fantasy environment
+lava cave,environment
+lava cave,fantasy environment
+ice cave,environment
+ice cave,fantasy environment
+ancient temple,architecture
+ancient temple,fantasy environment
+haunted house,architecture
+haunted house,horror environment
+dragon lair,environment
+dragon lair,fantasy environment
+goblin cave,environment
+goblin cave,fantasy environment
+elven city,environment
+elven city,fantasy environment
+dwarven forge,architecture
+dwarven forge,fantasy environment
+underwater city,environment
+underwater city,fantasy environment
+floating island,environment
+floating island,fantasy environment
+sky castle,architecture
+sky castle,fantasy architecture
+cloud city,environment
+cloud city,fantasy environment
+space colony,architecture
+space colony,sci-fi environment
+lunar base,architecture
+lunar base,sci-fi environment
+mars colony,architecture
+mars colony,sci-fi environment
+cyberpunk city,environment
+cyberpunk city,sci-fi environment
+neon street,environment
+neon street,sci-fi environment
+portal,prop
+portal,fantasy prop
+magic circle,prop
+magic circle,fantasy prop
+rune stone,prop
+rune stone,fantasy prop
+spell book,prop
+spell book,fantasy prop
+magic orb,prop
+magic orb,fantasy prop
+crystal ball,prop
+crystal ball,fantasy prop
+enchanted sword,weapon
+enchanted sword,fantasy weapon
+holy grail,prop
+holy grail,legendary artifact
+excalibur,weapon
+excalibur,legendary weapon
+mjolnir,weapon
+mjolnir,legendary weapon
+saxophone,musical instrument
+trumpet,musical instrument
+flute,musical instrument
+clarinet,musical instrument
+trombone,musical instrument
+tuba,musical instrument
+accordion,musical instrument
+harmonica,musical instrument
+banjo,musical instrument
+ukulele,musical instrument
+harp,musical instrument
+cello,musical instrument
+bass guitar,musical instrument
+electric guitar,musical instrument
+synthesizer,musical instrument
+synthesizer,electronics
+xylophone,musical instrument
+tambourine,musical instrument
+bongo,musical instrument
+djembe,musical instrument
+bagpipe,musical instrument
+sitar,musical instrument
+sitar,asian instrument
+erhu,musical instrument
+erhu,asian instrument
+koto,musical instrument
+koto,asian instrument
+ocarina,musical instrument
+pan flute,musical instrument
+kalimba,musical instrument
+typewriter,prop
+typewriter,vintage electronics
+calculator,prop
+calculator,electronics
+projector,electronics
+scanner,electronics
+router,electronics
+server rack,electronics
+server rack,technology
+hard drive,electronics
+circuit board,electronics
+chip,electronics
+cpu,electronics
+gpu,electronics
+robot,sci-fi
+robot,machine
+android,sci-fi
+android,robot
+cyborg,sci-fi
+cyborg,character
+mecha,sci-fi
+mecha,robot
+automaton,sci-fi
+automaton,robot
+combat drone,drone
+combat drone,military
+scout drone,drone
+cargo drone,drone
+mining drone,drone
+repair drone,drone
+sentry turret,weapon
+sentry turret,defense
+laser turret,weapon
+laser turret,sci-fi weapon
+plasma turret,weapon
+plasma turret,sci-fi weapon
+missile turret,weapon
+missile turret,defense
+shield generator,sci-fi
+shield generator,defense
+holographic display,sci-fi
+holographic display,electronics
+control panel,sci-fi
+control panel,prop
+reactor core,sci-fi
+reactor core,energy
+teleporter,sci-fi
+teleporter,fantasy prop
+cryopod,sci-fi
+cryopod,prop
+nanobot,sci-fi
+nanobot,robot
+power cell,sci-fi
+power cell,prop
+energy crystal,sci-fi
+energy crystal,fantasy prop
+cybernetic arm,sci-fi
+cybernetic arm,prosthetic
+cybernetic leg,sci-fi
+cybernetic leg,prosthetic
+cybernetic eye,sci-fi
+cybernetic eye,prosthetic
+mechanical heart,sci-fi
+mechanical heart,prosthetic
+wrench,tool
+screwdriver,tool
+pliers,tool
+hammer tool,tool
+saw,tool
+drill,tool
+drill,power tool
+grinder,tool
+grinder,power tool
+welder,tool
+anvil,tool
+anvil,blacksmith
+forge,tool
+forge,blacksmith
+tongs,tool
+tongs,blacksmith
+chisel,tool
+clamp,tool
+vice,tool
+tape measure,tool
+chainsaw,tool
+chainsaw,power tool
+lathe,tool
+lathe,machine
+3d printer,machine
+3d printer,technology
+laser cutter,machine
+laser cutter,technology
+cnc machine,machine
+cnc machine,industrial
+doll,toy
+action figure,toy
+plush,toy
+puppet,toy
+marionette,toy
+marionette,puppet
+kite,toy
+dice,prop
+dice,game
+puzzle,prop
+puzzle,game
+medal,prop
+medal,award
+wreath,decoration
+garland,decoration
+tombstone,prop
+tombstone,cemetery
+gravestone,prop
+gravestone,cemetery
+cross,prop
+cross,religious
+altar,prop
+altar,religious
+totem pole,prop
+totem pole,cultural artifact
+incense,prop
+incense,religious
+candelabra,lighting
+candelabra,prop
+obelisk,architecture
+obelisk,monument
+standing stone,architecture
+standing stone,ancient structure
+runestone,prop
+runestone,ancient artifact

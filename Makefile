@@ -1,58 +1,90 @@
-# Makefile for 项目打标系统
+# Makefile for SEO Tagging Pipeline v3.0
 
-.PHONY: all vocab tag visualize clean help llm-tag llm-test llm-convert external-tag
+.PHONY: all vocab tag dashboard test test-quick clean help \
+        debug-all debug-vocab debug-tag eval sample-eval \
+        gen-banlist gen-hierarchy increment increment-debug
 
-# 默认目标：执行完整流程
-all: vocab tag visualize
+MODE ?= production
 
-llm-tag:
-	@echo "LLM打标（DeepSeek-V3）..."
-	@python src/llm_tag.py
+# Full pipeline: vocab → tag → dashboard
+all: vocab tag dashboard
 
-llm-test:
-	@echo "测试 LLM API 连接..."
-	@python src/llm_tag.py --test
-
-llm-convert:
-	@echo "转换 LLM 打标结果为易读格式..."
-	@python src/convert_llm_tags.py
-
-external-tag:
-	@echo "使用外部NP短语库进行开放词表打标..."
-	@python src/04_tag_with_external_vocab.py
-
-# 构建词表
+# Build vocabulary
 vocab:
-	@echo "构建受控词表..."
-	python -m src.01_build_vocab
+	@echo "Building vocabulary..."
+	MODE=$(MODE) python -m src.vocab.builder
 
-# 项目打标
+# Tag projects
 tag:
-	@echo "对项目打标..."
-	python -m src.02_tag_projects
+	@echo "Tagging projects..."
+	MODE=$(MODE) python -m src.tagger.runner
 
-# 可视化
-visualize:
-	@echo "生成可视化..."
-	python -m src.03_visualize
+# Generate HTML dashboard
+dashboard:
+	@echo "Generating dashboard..."
+	MODE=$(MODE) python -m src.dashboard.report
 
-# 清理输出（谨慎使用）
+# Debug mode targets
+debug-all:
+	$(MAKE) all MODE=debug
+
+debug-vocab:
+	$(MAKE) vocab MODE=debug
+
+debug-tag:
+	$(MAKE) tag MODE=debug
+
+# Testing
+test:
+	python -m pytest tests/ -v
+
+test-quick:
+	python -m pytest tests/ -v -k "not integration"
+
+# Evaluation
+eval:
+	python -m src.dashboard.metrics
+
+sample-eval:
+	python scripts/sample_eval.py
+
+# Utility scripts
+gen-banlist:
+	python scripts/gen_banlist_candidates.py
+
+gen-hierarchy:
+	python scripts/gen_hierarchy_candidates.py
+
+# Clean v3.0 outputs
 clean:
-	@echo "清理输出文件..."
-	rm -f data/processed/*.csv
-	rm -f reports/figures/*.png
+	@echo "Cleaning output files..."
+	rm -rf data/processed/v3.0/
+	rm -f reports/*.html
 
-# 帮助信息
+# Incremental pipeline: expand vocab → tag new projects → dashboard
+increment:
+	@echo "Running incremental pipeline..."
+	MODE=$(MODE) python -m src.increment
+
+increment-debug:
+	$(MAKE) increment MODE=debug
+
+# Help
 help:
-	@echo "可用命令："
-	@echo "  make all      - 执行完整流程（词表→打标→可视化）"
-	@echo "  make vocab    - 仅构建词表"
-	@echo "  make tag      - 仅项目打标"
-	@echo "  make visualize - 仅生成可视化"
-	@echo "  make llm-tag     - LLM打标（DeepSeek-V3）"
-	@echo "  make llm-test    - 测试LLM API连接"
-	@echo "  make llm-convert       - 转换LLM打标结果为易读格式"
-	@echo "  make external-tag      - 使用外部NP短语库打标"
-	@echo "  make clean             - 清理输出文件"
-	@echo "  make help      - 显示此帮助信息"
-
+	@echo "Available commands:"
+	@echo "  make all          - Full pipeline (vocab → tag → dashboard)"
+	@echo "  make vocab        - Build vocabulary"
+	@echo "  make tag          - Tag projects"
+	@echo "  make dashboard    - Generate HTML dashboard"
+	@echo "  make debug-all    - Debug mode full pipeline"
+	@echo "  make debug-vocab  - Debug mode vocab building"
+	@echo "  make debug-tag    - Debug mode tagging"
+	@echo "  make test         - Run all tests"
+	@echo "  make test-quick   - Run tests (skip integration)"
+	@echo "  make eval         - Run metrics evaluation"
+	@echo "  make sample-eval  - Run sample evaluation"
+	@echo "  make gen-banlist  - Generate banlist candidates"
+	@echo "  make gen-hierarchy - Generate hierarchy candidates"
+	@echo "  make increment    - Incremental pipeline (expand vocab → tag new → dashboard)"
+	@echo "  make increment-debug - Incremental pipeline in debug mode"
+	@echo "  make clean        - Clean v3.0 outputs"

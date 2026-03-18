@@ -1,14 +1,11 @@
-from pathlib import Path
-from typing import Any, Optional
-
+"""I/O helpers for reading/writing JSON and CSV files."""
 import json
+from pathlib import Path
+from typing import Any
+
 import pandas as pd
 
-
-def ensure_dir(path: str | Path) -> Path:
-    target = Path(path)
-    target.mkdir(parents=True, exist_ok=True)
-    return target
+from src.utils import ensure_dir
 
 
 def read_json(path: str | Path) -> Any:
@@ -31,15 +28,3 @@ def write_csv(df: pd.DataFrame, path: str | Path, index: bool = False, **kwargs:
     p = Path(path)
     ensure_dir(p.parent)
     df.to_csv(p, index=index, **kwargs)
-
-
-def project_root(start: Optional[Path] = None) -> Path:
-    current = start or Path(__file__).resolve().parents[2]
-    return current
-
-
-
-
-
-
-

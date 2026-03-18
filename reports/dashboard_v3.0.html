@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Tagging Dashboard v3.0</title>
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+               max-width: 1200px; margin: 0 auto; padding: 20px; background: #fff; }
+        h1 { color: #333; border-bottom: 2px solid #4e79a7; padding-bottom: 10px; }
+        h2 { color: #333; }
+        h3 { color: #555; margin-top: 32px; }
+        .chart-row { display: flex; flex-wrap: wrap; gap: 16px; }
+        .chart-half { flex: 1; min-width: 500px; }
+    </style>
+</head>
+<body>
+    <h1>SEO Tagging Dashboard &mdash; v3.0</h1>
+
+    <div style="display:flex;flex-wrap:wrap;margin-bottom:24px">
+    <div style="flex:1;min-width:180px;background:#f8f9fa;border-radius:8px;
+                padding:20px;text-align:center;margin:8px;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+        <div style="font-size:14px;color:#666;margin-bottom:8px">Coverage</div>
+        <div style="font-size:28px;font-weight:bold;color:#333">100.0%</div>
+        <div style="color:#888;font-size:14px">0.00</div>
+    </div>
+    
+    <div style="flex:1;min-width:180px;background:#f8f9fa;border-radius:8px;
+                padding:20px;text-align:center;margin:8px;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+        <div style="font-size:14px;color:#666;margin-bottom:8px">Avg Tags/Project</div>
+        <div style="font-size:28px;font-weight:bold;color:#333">5.3</div>
+        <div style="color:#888;font-size:14px">-1.94</div>
+    </div>
+    
+    <div style="flex:1;min-width:180px;background:#f8f9fa;border-radius:8px;
+                padding:20px;text-align:center;margin:8px;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+        <div style="font-size:14px;color:#666;margin-bottom:8px">Unique Tags</div>
+        <div style="font-size:28px;font-weight:bold;color:#333">4,816</div>
+        <div style="color:#888;font-size:14px">-3275</div>
+    </div>
+    
+    <div style="flex:1;min-width:180px;background:#f8f9fa;border-radius:8px;
+                padding:20px;text-align:center;margin:8px;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+        <div style="font-size:14px;color:#666;margin-bottom:8px">Entropy</div>
+        <div style="font-size:28px;font-weight:bold;color:#333">10.23</div>
+        <div style="color:#888;font-size:14px">-0.34</div>
+    </div>
+    
+    <div style="flex:1;min-width:180px;background:#f8f9fa;border-radius:8px;
+                padding:20px;text-align:center;margin:8px;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+        <div style="font-size:14px;color:#666;margin-bottom:8px">Total Projects</div>
+        <div style="font-size:28px;font-weight:bold;color:#333">2,866</div>
+        
+    </div>
+    </div>
+
+    
+    <h3>Version Comparison</h3>
+    <table style="width:100%;border-collapse:collapse;margin-bottom:24px">
+        <thead><tr style="background:#f1f3f5">
+            <th style="padding:8px;text-align:left">Metric</th>
+            <th style="padding:8px;text-align:right">Previous</th>
+            <th style="padding:8px;text-align:right">Current</th>
+            <th style="padding:8px;text-align:right">Delta</th>
+        </tr></thead>
+        <tbody>
+            <tr>
+                <td style="padding:8px;border-bottom:1px solid #eee">coverage</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    1.0</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    1.0</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#666">
+                    0.00</td>
+            </tr>
+            
+            <tr>
+                <td style="padding:8px;border-bottom:1px solid #eee">avg_tags</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    7.19988591916558</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    5.260642009769714</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#dc3545">
+                    -1.94</td>
+            </tr>
+            
+            <tr>
+                <td style="padding:8px;border-bottom:1px solid #eee">unique_tags</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    8091</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    4816</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#dc3545">
+                    -3275</td>
+            </tr>
+            
+            <tr>
+                <td style="padding:8px;border-bottom:1px solid #eee">entropy</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    10.571245782763064</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right">
+                    10.229462231923016</td>
+                <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#dc3545">
+                    -0.34</td>
+            </tr>
+            
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee" colspan="3">New tags</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#28a745">
+                +3980</td>
+        </tr>
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee" colspan="3">Removed tags</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;text-align:right;color:#dc3545">
+                -7255</td>
+        </tr>
+        </tbody>
+    </table>
+    
+
+    <h3>Top 50 Tags</h3>
+    <div>                            <div id="c76e282c-49a5-4d3e-a6db-c7822cdcdd34" class="plotly-graph-div" style="height:1000px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("c76e282c-49a5-4d3e-a6db-c7822cdcdd34")) {                    Plotly.newPlot(                        "c76e282c-49a5-4d3e-a6db-c7822cdcdd34",                        [{"marker":{"color":"#4e79a7"},"orientation":"h","x":[415,394,317,247,180,165,155,147,147,141,134,126,125,123,108,105,100,98,89,88,81,80,80,72,69,67,66,65,65,63,62,61,58,58,57,57,56,54,53,53,47,47,46,45,45,44,44,44,43,41],"y":["ring","character","car","blue","ornate","brown","orange","hair","model","gray","fantasy","beige","black","white","metal","purple","eyes","statue","stone","red","fantasy creature","dark","creature model","sword","two","silver","long","wings","helmet","dragon","robot","figurine","curved","sculpture","stylized","logo","anime","bust","creature","human","tail","jacket","detailed","prop","texture","accents","shoes","wearing","visible","small"],"type":"bar"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"yaxis":{"autorange":"reversed"},"margin":{"l":200},"title":{"text":"Top 50 Tags by Frequency"},"height":1000},                        {"responsive": true}                    )                };            </script>        </div>
+
+    <div class="chart-row">
+        <div class="chart-half">
+            <div>                            <div id="20df35f2-d45c-4b1b-b747-8857cd586767" class="plotly-graph-div" style="height:350px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("20df35f2-d45c-4b1b-b747-8857cd586767")) {                    Plotly.newPlot(                        "20df35f2-d45c-4b1b-b747-8857cd586767",                        [{"marker":{"color":"#59a14f"},"nbinsx":50,"x":[415,394,317,247,180,165,155,147,147,141,134,126,125,123,108,105,100,98,89,88,81,80,80,72,69,67,66,65,65,63,62,61,58,58,57,57,56,54,53,53,47,47,46,45,45,44,44,44,43,41,40,38,37,37,37,35,35,34,34,34,33,33,32,30,29,28,28,28,28,28,27,27,27,27,27,26,26,26,25,25,25,25,25,24,24,23,23,23,22,22,22,22,21,21,21,21,21,20,20,20,19,19,19,18,18,18,18,18,18,18,18,17,17,17,17,17,17,17,16,16,16,16,16,16,16,15,15,15,15,15,15,15,15,15,15,15,14,14,14,14,14,14,14,14,14,14,14,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,12,12,12,12,12,12,12,12,12,12,12,12,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"type":"histogram"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"title":{"text":"Tag Frequency Distribution"},"xaxis":{"title":{"text":"Frequency (# projects)"}},"yaxis":{"title":{"text":"# Tags"}},"height":350},                        {"responsive": true}                    )                };            </script>        </div>
+        </div>
+        <div class="chart-half">
+            <div>                            <div id="0f0b5872-cefb-4a4b-8ec6-7b5ef15573ec" class="plotly-graph-div" style="height:400px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("0f0b5872-cefb-4a4b-8ec6-7b5ef15573ec")) {                    Plotly.newPlot(                        "0f0b5872-cefb-4a4b-8ec6-7b5ef15573ec",                        [{"labels":["seo_L2","seo_L3","seo_L1","seo_L4"],"marker":{"colors":["#4e79a7","#f28e2b","#e15759","#76b7b2"]},"values":[1750,12659,367,301],"type":"pie"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"title":{"text":"Tag Source Distribution"},"height":400},                        {"responsive": true}                    )                };            </script>        </div>
+        </div>
+    </div>
+
+    <div class="chart-row">
+        <div class="chart-half">
+            <div>                            <div id="65171970-3c55-4eed-8d68-bb48d3c8511d" class="plotly-graph-div" style="height:350px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("65171970-3c55-4eed-8d68-bb48d3c8511d")) {                    Plotly.newPlot(                        "65171970-3c55-4eed-8d68-bb48d3c8511d",                        [{"marker":{"color":"#b07aa1"},"nbinsx":20,"x":[6,7,4,7,6,4,6,4,6,5,7,7,6,6,6,4,8,7,6,6,6,5,4,6,6,4,5,5,4,5,5,4,5,4,5,3,5,4,6,6,7,7,4,6,8,8,7,7,5,6,6,5,4,4,7,5,5,6,5,6,5,6,6,3,5,8,6,5,5,5,6,5,6,4,4,6,5,5,8,6,4,7,8,7,4,7,4,4,5,4,4,5,6,3,4,5,4,5,5,5,5,4,4,6,5,6,6,5,5,4,5,5,4,4,4,5,7,6,5,7,5,4,5,5,5,6,4,5,5,4,6,4,4,6,7,4,5,4,6,5,4,4,5,7,6,4,4,4,7,6,5,5,5,6,5,5,6,7,5,5,4,6,4,5,6,6,6,6,4,5,5,5,6,6,4,6,8,6,6,4,4,5,5,5,5,5,5,5,4,7,5,5,5,5,4,5,4,4,4,6,5,5,6,7,6,5,5,3,5,6,4,6,5,4,7,4,4,5,5,5,5,5,4,4,5,6,4,5,4,5,4,6,5,5,4,6,4,5,5,4,5,6,3,5,5,5,6,7,6,9,6,7,5,6,5,5,5,5,6,5,5,7,7,4,5,5,5,5,4,6,6,5,6,4,3,6,4,5,4,7,5,6,4,4,6,6,3,7,6,6,6,6,6,4,5,4,7,7,5,6,6,4,4,5,5,6,6,7,5,6,6,6,5,7,5,5,5,7,5,5,4,5,7,6,6,4,6,5,5,5,6,7,5,5,4,6,7,7,5,5,6,7,7,5,4,4,7,4,6,5,4,6,5,8,5,6,4,5,6,5,4,4,6,3,3,7,7,5,7,5,6,6,6,5,9,6,4,6,5,5,5,5,6,5,6,5,7,5,4,7,5,6,6,6,4,6,6,8,4,6,4,6,5,5,6,5,5,5,4,3,5,6,5,4,5,3,5,7,5,5,5,4,4,5,4,5,4,4,6,5,6,6,4,6,7,5,7,6,4,5,6,5,5,4,6,5,6,5,5,4,6,4,4,5,5,4,6,4,5,4,5,6,6,6,6,6,6,6,5,6,7,5,5,3,9,4,6,4,4,7,5,5,5,6,5,4,5,5,5,4,6,4,5,4,6,5,5,4,4,6,5,6,7,5,7,4,6,8,7,4,6,5,4,6,4,4,5,5,6,6,6,4,5,5,4,5,5,5,4,7,5,4,4,5,5,5,5,6,6,7,5,4,6,5,5,4,7,4,5,6,7,6,5,6,5,6,8,3,5,6,4,5,5,5,6,4,6,4,6,4,6,5,4,5,4,5,5,6,6,4,6,6,6,7,5,4,5,4,5,6,6,4,5,5,5,4,5,4,5,6,5,4,6,5,6,6,4,4,5,5,4,6,5,5,5,6,6,5,5,6,3,5,4,5,6,7,5,5,5,4,4,5,6,4,6,5,6,4,5,5,5,4,4,5,6,4,4,5,7,5,4,6,6,5,5,7,5,4,4,5,5,5,6,5,5,7,4,6,6,7,6,4,6,7,6,5,5,8,6,5,8,3,6,7,4,5,6,6,6,5,6,5,5,6,4,6,5,5,6,4,6,5,5,6,4,6,3,5,5,6,4,5,5,7,3,5,5,5,4,4,6,5,5,6,5,6,6,6,5,6,4,7,6,6,5,5,5,4,6,6,5,5,5,5,5,4,5,6,5,5,5,5,4,4,4,3,7,4,4,5,5,4,5,6,4,5,4,5,4,5,5,7,6,5,5,6,6,6,3,6,6,5,6,5,5,6,5,5,5,5,5,6,5,6,6,6,6,6,5,5,6,5,5,5,6,5,5,5,6,3,5,5,6,5,6,7,4,5,6,5,5,5,6,6,6,6,6,3,5,4,5,4,5,5,4,5,8,4,4,6,6,4,5,3,5,6,5,6,6,4,6,4,4,5,5,7,7,7,4,6,5,4,4,6,5,6,7,4,6,7,5,5,6,6,5,5,4,4,5,5,4,4,6,5,5,5,5,5,7,4,5,5,5,5,3,7,5,6,5,5,5,6,3,6,6,4,6,5,5,5,5,6,6,5,7,4,4,7,5,4,7,5,5,5,5,5,6,5,4,5,5,6,5,5,5,7,6,4,4,7,7,7,6,5,7,4,7,5,4,5,5,6,5,7,6,6,5,3,5,5,6,4,8,5,4,7,4,4,6,6,4,6,6,6,5,4,6,4,6,4,5,5,4,5,5,5,5,5,5,3,4,5,6,4,7,5,4,5,5,5,4,4,6,4,5,6,6,7,5,5,5,6,5,6,6,6,6,5,5,5,5,5,7,5,6,7,4,5,6,6,6,5,6,5,8,5,5,4,6,6,6,6,6,4,7,5,6,5,6,5,5,5,5,4,7,6,5,6,5,5,5,7,5,5,5,5,6,5,5,7,6,7,7,7,5,5,4,5,6,7,5,5,6,4,5,5,4,6,5,5,5,4,3,6,6,5,5,5,5,7,6,6,5,5,5,5,4,4,4,5,6,6,7,4,5,3,6,5,8,5,4,6,5,6,4,5,7,5,3,5,6,7,4,5,4,4,4,4,5,4,5,6,5,5,6,5,4,4,7,5,4,4,5,4,5,6,6,5,5,5,4,5,6,5,5,5,6,6,5,5,7,4,6,5,5,4,6,5,5,6,5,6,6,5,6,7,5,5,5,7,4,5,6,5,4,4,6,4,7,5,6,4,7,6,5,4,5,4,7,6,5,5,6,6,5,5,4,6,5,6,4,6,6,5,7,6,5,6,4,6,6,4,7,4,5,6,5,6,5,5,4,6,5,5,6,5,5,6,4,5,4,6,5,4,6,5,6,6,5,5,4,7,6,8,7,6,6,5,7,5,5,6,3,5,6,6,5,5,5,8,6,6,5,4,5,7,4,5,5,6,5,5,5,7,5,5,7,5,6,3,6,6,5,5,4,6,4,6,5,5,5,5,5,5,6,6,6,5,6,4,4,6,6,7,4,5,6,5,6,4,5,5,5,6,4,5,5,4,5,5,5,6,6,6,6,4,5,5,5,5,5,5,4,6,4,5,5,6,6,6,5,4,6,6,5,6,6,6,5,5,5,7,5,7,3,6,7,7,6,9,4,6,6,6,6,6,6,6,5,6,5,8,7,7,5,6,5,5,8,6,7,5,5,6,5,6,5,5,4,4,6,6,6,6,7,6,5,5,4,4,6,7,5,5,5,4,5,4,5,5,5,3,5,6,5,5,4,6,6,4,7,7,5,5,5,6,7,7,4,6,5,2,5,6,7,7,4,6,5,5,5,6,7,6,6,4,5,3,8,5,6,4,5,5,7,5,4,5,4,4,4,6,5,5,4,5,7,6,6,6,5,5,5,6,6,7,4,4,4,6,5,5,6,5,4,5,4,4,6,5,3,5,5,6,7,5,6,4,5,6,5,7,6,6,5,4,4,5,4,5,4,4,5,4,4,4,5,4,4,6,6,4,4,4,7,5,5,5,5,4,4,5,4,5,7,5,5,7,6,8,5,4,5,7,6,6,6,4,6,5,4,5,4,5,6,4,6,5,7,5,6,6,6,5,6,6,5,4,5,7,7,6,4,4,6,4,6,6,4,6,5,6,4,6,6,7,3,5,6,5,6,5,5,4,6,4,5,6,6,6,4,6,4,7,4,7,6,6,5,4,4,5,5,4,6,5,6,7,6,4,6,5,4,5,8,6,5,5,7,5,5,6,5,3,6,5,6,6,5,5,5,4,4,5,5,5,5,5,5,5,4,5,4,5,4,5,6,5,5,6,4,3,6,5,5,6,5,7,6,7,5,6,4,7,4,6,5,5,6,5,4,6,6,5,5,5,5,4,7,6,5,5,4,6,4,5,6,5,5,5,6,5,6,5,4,6,5,4,6,5,5,5,4,5,6,5,5,5,6,6,6,6,4,5,5,4,7,5,4,6,5,5,4,5,4,4,5,4,5,5,5,5,7,9,6,5,4,5,5,4,5,3,4,7,7,4,5,4,5,5,6,5,5,6,5,4,2,5,5,5,7,4,5,6,5,6,6,5,5,7,3,4,5,4,6,6,7,5,5,4,4,5,6,5,7,6,7,5,5,5,5,5,6,5,6,7,5,6,6,6,5,5,6,6,5,6,4,4,7,4,7,4,5,5,5,5,6,4,7,6,7,6,6,6,6,6,5,6,5,5,8,4,3,3,5,5,6,7,7,5,5,5,8,5,5,5,5,5,7,3,4,5,5,6,5,4,4,5,4,5,5,5,4,5,5,5,4,8,6,5,6,5,5,5,6,8,6,7,5,4,4,4,4,6,7,6,7,5,4,5,4,6,7,7,6,6,5,5,5,5,5,6,5,6,5,6,5,5,4,7,7,5,4,5,5,6,5,6,4,5,4,7,5,4,6,6,7,5,5,5,5,4,5,5,6,6,3,6,5,6,7,6,5,7,4,6,5,5,4,7,6,6,6,5,5,4,6,5,5,6,5,5,5,6,5,5,6,5,4,7,6,6,5,8,5,6,4,5,7,5,7,6,6,4,4,5,5,6,5,7,5,6,4,6,5,8,4,3,3,5,5,5,5,5,5,4,7,6,6,4,5,5,5,5,5,6,4,6,5,9,5,5,5,6,6,6,7,5,5,4,6,5,5,5,5,5,5,6,5,6,5,5,7,4,5,5,6,5,7,4,7,4,4,5,5,6,7,4,4,5,6,4,4,5,5,4,7,6,5,6,4,6,5,7,5,5,4,6,6,5,4,6,5,5,6,5,4,5,6,6,4,5,5,7,5,5,4,6,6,5,7,7,5,4,3,5,6,4,4,5,6,5,6,4,5,4,7,5,6,5,4,5,3,4,6,5,6,5,7,5,5,6,6,5,7,5,5,5,5,5,7,4,6,8,6,5,4,5,5,6,5,6,5,4,6,6,8,6,4,7,5,5,6,4,4,5,5,5,4,6,5,4,5,5,5,5,4,6,6,6,5,5,6,4,8,6,6,4,5,4,6,5,6,6,6,5,4,6,3,5,6,5,7,4,4,4,5,5,5,6,5,5,6,6,6,7,5,5,5,5,5,5,5,7,4,4,4,5,8,5,6,6,5,4,6,5,3,5,4,6,3,4,4,5,4,7,5,3,4,5,5,5,4,4,4,7,5,6,5,4,5,7,5,6,5,5,4,3,6,6,5,5,4,3,4,6,4,4,6,6,4,7,7,4,2,6,4,8,5,5,6,5,4,4,6,5,6,7,5,5,4,4,5,5,5,6,6,4,4,6,6,4,5,4,5,6,4,5,5,4,5,6,7,6,6,4,6,4,5,4,5,6,5,5,4,7,4,3,3,6,4,5,6,4,5,5,6,6,4,5,6,5,4,5,5,5,3,5,5,4,4,6,5,6,5,6,4,4,6,4,7,4,5,5,3,7,6,5,6,5,4,4,6,5,5,4,4,6,5,6,5,5,7,5,5,4,7,6,5,5,5,6,6,6,5,7,8,4,6,6,6,7,4,6,6,7,6,5,6,4,6,3,4,5,5,7,5,7,5,4,6,5,6,6,4,4,7,3,6,4,6,6,6,4,7,3,6,6,5,5,5,6,7,4,5,5,6,5,6,5,7,5,5,6,4,5,6,6,4,6,7,4,5,7,7,4,4,7,5,5,5,6,6,6,4,6,3,4,4,5,4,6,6,6,7,4,6,6,6,5,6,6,5,3,5,6,6,5,8,5,6,7,5,6,7,4,6,5,6,4,4,5,4,9,8,6,8,5,6,5,5,6,5,6,5,4,5,5,5,7,6,6,4,6,4,7,6,5,4,5,7,5,4,8,5,6,5,4,5,5,3,6,7,5,7,5,5,6,5,5,5,7,6,5,4,5,6,4,5,6,5,6,5,5,4,6,6,6,4,6,7,5,5,4,6,4,6,5,5,6,6,4,4,4,7,5,7,4,5,5,6,8,6,5,6,5,4,7,5,5,5,6,5,5,4,5,4,4,6,5,6,5,5,4,8,6,5,6,6,5,6,3,5,4,4,4,5,3,4,4,4,6,7,7,4,5,5,5,4,6,4,8,5,7,5,6,8,4,4,6,5,5,6,7,6,6,4,4,5,5,5,6,5,4,5,5,5,4,5,7,5,6,4,7,6,4,6,6,6,5,5,4,8,6,7,6,6,5,4,6,6,5,6,6,7,5,5,5,6,5,6,6,6,6,10,7,6,5,5,6,7,8,6,4,6,3,6,5,5,4,4,6,6,5,6,5,6,6,5,5,7,7,4,3,5,6,6,6,5,5,6,3,5,4,5,7,6,5,5,6,4,6,5,4,5,6,4,4,5,5,4,4,4,5,4,5,6,5,7,5,5,5,6,5,6,5,5,7,6,5,5,7,5,5,6,5,6,5,7,3,4,3,5,5,6,6,4,6,5,5,5,6,6,5,6,6,5,4,5,7,4,3,6,5,5,5],"type":"histogram"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"title":{"text":"Tags per Project Distribution"},"xaxis":{"title":{"text":"# Tags"}},"yaxis":{"title":{"text":"# Projects"}},"height":350},                        {"responsive": true}                    )                };            </script>        </div>
+        </div>
+    </div>
+
+    
+    <h3>Sample Projects (first 20)</h3>
+    <div style="max-height:400px;overflow-y:auto;border:1px solid #ddd;border-radius:4px">
+        <table style="width:100%;border-collapse:collapse">
+            <thead><tr style="background:#f1f3f5;position:sticky;top:0">
+                <th style="padding:8px;text-align:left">Project ID</th>
+                <th style="padding:8px;text-align:left">Tags</th>
+                <th style="padding:8px;text-align:left">Sources</th>
+            </tr></thead>
+            <tbody>
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">608bcdfd-9fbe-4018-b904-61d8e0931580</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">car, character, whiskers, bow, yellow cup, kitty</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L2, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">1fac53f7-abd2-4c1e-887d-b29f5dc48abc</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">purple, small mouse, leaving, black armor, long, hair, elf warrior</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">2c259e32-8685-434b-b684-fd61677a3b85</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">medieval knight, knight figure, ornate, shield</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">93ca8193-a1e2-4492-8d7c-e89f5fce689a</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">character, tail, pleated, black tights sailor-style, hair, cat, skirt black</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">36a81391-cc29-4b8c-bc66-9cd089601e19</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">scene, two, people, tattoos, beach, long brown</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">15228af6-afb5-4014-b20d-cdee20ab282f</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">skulls, features, elongated, monster hot rod</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">20921347-d9a4-4d0c-8354-1b0e7a42ebb1</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">architecture, stone, tones, rocky, arid, desert</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L1, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">cc8f548c-7330-4798-8354-b19a4974832a</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">honda xr, racing, blue, number</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">f1c4a6b8-c71b-480f-8a58-abf13f2202ff</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">river, chocolate, colorful, bears, sugar mountains, gummy</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">7c88ef5e-8177-4207-8711-cc25669199ee</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">attire, pot, dallah, traditional, held</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">3b98c180-2928-4bd3-906f-5a15eee0a7f1</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">fantasy, ornate, blue, white, robes, boots, muscular</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L1, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">e3573d52-1543-4aed-9b6a-72b784582dab</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">accents, anatomical, pink tones, muscles, vaginal region, red, beige</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">309a5601-cd6c-4e91-8457-91e7327d143a</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">car, character, hair, blue, shorts, metallic prosthetic arm</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L2, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">762ddf82-00b6-4763-a14a-a6d87c741c37</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">pathways decking, architectural, plan showing, showing turf, structural, measured</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">3a5c1c45-a1bc-466f-ad32-62f5503840b8</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">rope-railed walkway warm, lanterns, wood, plank textures, tones, wooden cabin</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">d4137eaa-0e85-485c-88a8-15e1292ee5ca</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">car, protective, blue, background</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">101f3171-5b34-44db-97d9-b2894071f201</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">sword, ring, ornate, golden warrior statue, pendant, rocky, top, statue model</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L2, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3, seo_L4</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">d3917bae-558d-486c-b518-7704cb0f953d</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">car, character, red trim, blue, doll-like, police officer figure, stylized police officer</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L2, seo_L3, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">0013b89d-85d1-4e92-b432-6fa27665bfeb</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">dragon, outfit horns, red outfit, wings, fantasy character, creature</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L3, seo_L3, seo_L3, seo_L4, seo_L4</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">0d2215a8-f5b2-4ada-9842-9dea11927a0b</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">ring, figurine, blonde demon girl, ornate, eyes, blue flame effects</td>
+            <td style="padding:6px;border-bottom:1px solid #eee;font-size:12px">seo_L2, seo_L2, seo_L3, seo_L3, seo_L3, seo_L3</td>
+        </tr>
+        </tbody>
+        </table>
+    </div>
+    
+
+    
+    <h2 style="color:#333;border-bottom:2px solid #e15759;padding-bottom:8px;margin-top:48px">
+        AI Evaluation (v3.0 vs v2.1)</h2>
+    <p style="color:#666;font-size:13px">
+        20 randomly sampled projects evaluated by DeepSeek-V3 for tag quality comparison.
+    </p>
+
+    <div style="max-height:600px;overflow-y:auto;border:1px solid #ddd;border-radius:4px;
+                margin-bottom:24px">
+        <table style="width:100%;border-collapse:collapse">
+            <thead><tr style="background:#f1f3f5;position:sticky;top:0">
+                <th style="padding:8px;text-align:left;min-width:100px">Project ID</th>
+                <th style="padding:8px;text-align:left;min-width:150px">Description</th>
+                <th style="padding:8px;text-align:left;min-width:120px">v3.0 Tags</th>
+                <th style="padding:8px;text-align:left;min-width:120px">v2.1 Tags</th>
+                <th style="padding:8px;text-align:left;min-width:200px">AI Evaluation</th>
+            </tr></thead>
+            <tbody>
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">688ace8e-737...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">sneaker with neon lightning pattern on black fabric, white laces, and light sole</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">laces, neon, white, black fabric</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">shoes pocket square, dark-robed, nike swoosh, lacing, la ropa, jordan sneaker, white-suited, stiletto</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is much better as it provides highly relevant and accurate tags based on the description. v2.1 suffers from severe hallucinations and irrelevant terms like 'stiletto' and 'pocket square'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">9ca99b03-57b...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">peach-colored human ear perforated with holes, smooth silicone-like texture</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">icon, human, holes, silicone-like texture, perforated</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">perforated, bincha del auricular, earrings realistic skin, pear-shaped, tooth-shaped, eye-shaped, subtle creases, soundhole</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 offers highly relevant and specific tags that accurately describe the ear model. v2.1 contains irrelevant shapes, foreign language terms, and hallucinations like 'tooth-shaped'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">528f0c80-661...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">ninja figurine with raised fist, chibi character wearing robe and belt</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, character, raised fist, ninja, robe, figurine model</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">geisha figurine, skin um humanoide, chibi-style, conan edogawa, dragon-carved, majin buu character, banana mascot wearing, tattooed fighter</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is significantly better, capturing the core elements like 'ninja' and 'raised fist', despite a minor hallucination of 'ring'. v2.1 is filled with completely irrelevant character names and extreme hallucinations.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">baa61209-529...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">ornate gold pendant with emerald-green stones, decorative jewelry piece with int...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">jewelry, emerald-green stones, ornate, edges, pendant, filigree</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">piece, intricate, gold-embroidered, stone-textured, gold-green, bracelets gray textured, gold lapel pin</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 provides excellent coverage and specificity, accurately capturing the jewelry's details like 'filigree' and 'emerald-green stones'. v2.1 includes inaccurate tags and misses the core subject of a pendant.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">55aec37e-b76...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">Spider-Man inspired cartoon character with red mask, gray shirt featuring a red ...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">car, ring, oversized, gray</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">spider emblem, skin um humanoide, mario character jumping, child wearing spider, red-cloaked, patrick star cartoon, spiderman, banana mascot wearing</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">Both versions struggle with hallucinations, but v3.0 misses the core subject entirely with tags like 'car' and 'ring'. v2.1 captures 'spiderman' and 'spider emblem' but is bogged down by bizarre, irrelevant character tags.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">cc3aee9f-819...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">handgun held by suited man</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">man, suited, handgun, held</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">man, open armed pose, ammunition, three-armed, holding large syringe, crossed rifles</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is highly accurate and directly reflects the description with perfect relevance. v2.1 contains absurd hallucinations such as 'three-armed' and 'holding large syringe'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">23739f7e-64a...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">black anodized bike brake lever with circular pivot and long curved lever, metal...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">reflections, black anodized bike, long, curved, subtle, anodized bike brake</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">brake lever, pivot</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 offers much better coverage and specificity, capturing the texture, color, and shape of the object. v2.1 is accurate but far too sparse to be effective for SEO.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">33efa8b1-1f8...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">bat hanging upside down from ceiling, ink sketch with detailed wings and ears</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ink, bat, wings, detailed, ears, upside</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">upside down, hanging, ceiling, suit yellow bat, flying pig, cage frame exposed, wings reading book, swing top cap</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 provides clean, relevant tags that accurately describe the bat sketch. v2.1 is plagued by nonsensical hallucinations like 'flying pig' and 'wings reading book'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">5bebe97d-9f7...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">bat wings headband prop with curved arch and gray material</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">prop, bat, wings, curved, arch</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">prop, leathery wings, swing top cap, suit yellow bat, wind-sculpted, fan-shaped, soporte para varita</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is concise, relevant, and perfectly covers the physical attributes of the prop. v2.1 includes irrelevant terms, foreign language, and hallucinations like 'swing top cap'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">fcaccb72-60a...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">script name necklace in rose gold with glossy script lettering</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, gold, name, glossy, script lettering</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">name, lettering, gold-embroidered, starburst ornament, burgundy script, statement necklace, pentagram necklace</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 captures the material and style well, though it incorrectly includes 'ring'. v2.1 fails due to inaccurate descriptors and hallucinations like 'pentagram necklace' and 'burgundy script'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">508cc2c3-c7f...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">yellow insulated cooler bag with white handles, shoulder strap, and reflective i...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">reflective, interior lining, handles, bag, strap, cooler</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">insulated, cooler, shoulder, interior, handles, plastic clothes hanger, tem uma mochila, structured purse</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 provides highly relevant and comprehensive tags that perfectly describe the cooler bag. v2.1 includes foreign language phrases and irrelevant items like 'plastic clothes hanger'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">dc772c84-0e1...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">head and shoulders portrait of person wearing blue shirt with blurred face</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, person wearing, face, portrait, shirt</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">shoulders portrait, person, blue-eyed, billed, blurred-face, two-person, blue-dress, el rostro</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is generally more accurate, though it suffers from a 'ring' hallucination. v2.1 includes contradictory tags like 'two-person' and 'blue-dress', along with foreign language terms.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">2126a0e5-30f...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">medieval king statue wearing robe and crown holding a scroll, gray 3D model</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, model, scroll, king, statue wearing, gray</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">3d model, medieval, pieda estatua grande, regal appearance, dragon-carved, cerbelum throne, ancient scholar, body showing historical</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 captures the core elements of the king statue well, despite a recurring 'ring' hallucination. v2.1 is cluttered with foreign language and irrelevant details like 'cerbelum throne'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">0983ebd2-fef...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">Cartoon character with purple outfit and blue twin-tailed hair, stylized humanoi...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">fantasy, car, character, stylized humanoid, purple, hair</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">skin um humanoide, cartoonized, purple toy camera, peach shaped mascot, purple alien hand, joker minifigure, elsa figurine, geisha figurine</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is much better at capturing the character's design, though it includes a hallucinated 'car' tag. v2.1 is completely derailed by bizarre hallucinations and irrelevant character names.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">0bb5c08d-782...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">stylized four-tree ring sculpture with green foliage and brown trunks</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, sculpture, stylized, trunks, foliage</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">four, trunks, pieda estatua grande, flower-decorated, mystical tree, arc-shaped, snake-shaped</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is highly relevant and accurately captures the 'ring sculpture' and its natural elements. v2.1 includes foreign language and inaccurate shapes like 'snake-shaped'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">e0728ec0-e24...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">woman with pistol in black leather outfit sitting on a ledge in a nighttime urba...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">leather, nighttime urban, scene, black, sitting</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">woman, sitting, de roupa preta, dark-clothed, holster</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 captures the setting and attire well but misses the main subject of the woman and pistol. v2.1 captures the subject better but is hindered by foreign language tags.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">0af9e7cb-92c...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">rock block with jagged facets and gray stone texture</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">rock, jagged, facets, stone, block</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">jagged, stone-block, stone-gray, rock-textured, ferrero rocher, stone-paved, arte en piedra, rounded pebbles</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 provides perfectly relevant and specific tags for the rock block. v2.1 includes contradictory tags like 'rounded pebbles' and bizarre hallucinations like 'ferrero rocher'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">26aebbfc-7b1...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">mint green perfume bottle with ornate floral collar, decorative cap, glass textu...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">cap glass texture, ornate, bottle, floral, decorative cap</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">mint, collar, flower-decorated, bottle-shaped, mint-green, opium pendant, plush-textured, fragrans</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 accurately describes the bottle's physical features and textures. v2.1 captures the color well but introduces inaccurate textures and irrelevant items like 'opium pendant'.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">293b1bb8-8ab...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">futuristic skyscraper with teal neon lighting and glassy panels, cyberpunk archi...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">architecture, multi-floored tower, panels, skyscraper, lighting</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">cyberpunk, architecture, torres fl rez, skylight, modern lobby, observatory style building, futuristic vault, parisian building</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 provides excellent, accurate coverage of the skyscraper's architectural features. v2.1 includes contradictory styles like 'parisian building' and foreign language artifacts.</td>
+        </tr>
+        
+        <tr>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;white-space:nowrap">eeed4e05-ea7...</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#555">square silver stud earring with white gemstone set in a metal prong setting</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#4e79a7">ring, gemstone set, stud earring, silver, metal, setting</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top;color:#e15759">stud, earrings realistic skin, small gold bell, silver-black, metallic cuirass breastplate, transparent jewel case, gold lapel pin, five pocket styling</td>
+            <td style="padding:8px;border-bottom:1px solid #eee;font-size:11px;
+                        vertical-align:top">v3.0 is highly specific and relevant to the jewelry piece described. v2.1 is filled with completely irrelevant and nonsensical tags like 'metallic cuirass breastplate' and 'five pocket styling'.</td>
+        </tr>
+        </tbody>
+        </table>
+    </div>
+
+    <h3>AI Summary</h3>
+    <div style="background:#f8f9fa;border-left:4px solid #4e79a7;padding:16px 20px;
+                border-radius:0 4px 4px 0;line-height:1.6;font-size:14px">
+        基于对提供的20个项目（v3.0 与 v2.1）的标签生成结果的深入对比分析，以下是关于SEO标签质量的专业评估报告：<br><br>### 1. 整体质量 (Overall Quality)<br>**结论：v3.0 版本的整体质量具有压倒性优势，显著优于 v2.1 版本。**<br>*   **v3.0** 提供了高度相关、准确且具体的标签，能够精准提取描述中的材质、颜色、形状和核心物体，非常符合SEO的精准匹配需求。<br>*   **v2.1** 处于几乎不可用的状态。它受到严重的“AI幻觉（Hallucinations）”困扰，充斥着大量与描述毫无关系的词汇、荒诞的流行文化角色以及外语片段，这会对SEO产生极大的负面影响（导致跳出率升高和索引混乱）。<br><br>### 2. 各自的共同优势 (Common Strengths)<br>*   **v3.0 的优势：**<br>    *   **高度相关与精准：** 能够完美捕捉物体的细节特征（如项目4的“filigree, emerald-green stones”，项目19的“multi-floored tower”）。<br>    *   **语言纯净度高：** 彻底清除了v2.1中存在的外语和乱码问题，标签全部为规范的英语。<br>    *   **结构化良好：** 标签多为高质量的名词或名词短语，非常适合作为搜索关键词。<br>*   **v2.1 的优势（极其有限）：**<br>    *   **偶尔能抓住被v3.0遗漏的核心实体：** 在极少数情况下（如项目5和项目16），v2.1 抓住了核心主体（“spiderman”, “woman”），而v3.0反而只提取了边缘属性或背景。<br><br>### 3. 各自的共同劣势 (Common Weaknesses)<br>*   **v3.0 的劣势：**<br>    *   **核心实体丢失（Entity Dropping）：** 有时会过度关注修饰语而漏掉最重要的主语。例如项目5（漏掉了蜘蛛侠，只写了oversized, gray）和项目16（漏掉了女人和手枪，只写了leather, nighttime, sitting）。<br>    *   **系统性高频幻觉：** 存在几个特定的词汇在不该出现的时候反复出现（详见第4点）。<br>    *   **词组切分偶尔生硬：** 例如项目18中的 “cap glass texture” 应该被切分为 “cap” 和 “glass texture”。<br>*   **v2.1 的劣势：**<br>    *   **灾难性的幻觉：** 凭空捏造完全无关的物体（如项目6的“three-armed”，项目8的“flying pig”，项目17的“ferrero rocher”）。<br>    *   **流行文化/IP污染：** 强行插入无关的动漫或电影角色（如项目3的“conan edogawa”，项目5的“mario, patrick star”，项目14的“elsa, joker”）。<br>    *   **多语言混杂：** 频繁出现西班牙语/葡萄牙语等非英语词汇（如“pieda estatua grande”, “skin um humanoide”, “el rostro”）。<br><br>### 4. 特定问题与规律 (Specific Issues & Patterns)<br>通过数据分析，v3.0 暴露出了一个非常明显的**系统性错误（Systematic Error）**：<br>*   **“Ring” 和 “Car” 的强制性幻觉：** <br>    *   词汇 **"ring"** 在完全无关的项目中高频出现（项目3, 5, 10, 12, 13, 15, 20）。这表明v3.0的模型在推理时对 "ring" 这个词存在极高的Logit偏差（Bias），或者在Prompt中被不小心作为示例引入，导致模型将其作为默认的“保底”标签。<br>    *   词汇 **"car"** 也出现了类似情况（项目5, 14）。<br><br>### 5. 改进建议 (Recommendation for Next Steps)<br>为了在 v3.0 的基础上继续优化，建议采取以下行动：<br><br>1.  **修复系统性幻觉（最高优先级）：** 检查v3.0的Prompt（提示词）或Few-shot示例，移除任何可能导致模型偏好输出 "ring" 或 "car" 的引导。如果使用的是微调模型，需检查训练集中是否过度包含了这两个词。<br>2.  **强化“核心实体（Core Entity）”提取：** 在Prompt中明确要求模型：“必须首先提取描述中的核心主语/名词（Who/What），然后再提取修饰性的属性（颜色、材质、背景）”。以解决项目5和项目16中主语丢失的问题。<br>3.  **优化标签切分逻辑（Chunking）：** 增加对标签长度和组合的限制，避免生成像 “cap glass texture” 这样粘连的复合词，确保每个标签都是一个独立的SEO搜索意图。<br>4.  **保持当前的温度值（Temperature）/惩罚机制：** v3.0 成功消除了 v2.1 中天马行空的幻觉和外语，说明当前的生成参数（如较低的Temperature或较高的幻觉惩罚）是正确的，在后续迭代中务必保持这一设定，防止质量倒退。
+    </div>
+    
+
+    <footer style="margin-top:40px;padding-top:16px;border-top:1px solid #eee;
+                    color:#999;font-size:12px">
+        Generated by SEO Tagging Pipeline v3.0
+    </footer>
+</body>
+</html>

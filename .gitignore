@@ -7,7 +7,7 @@ env/
 data/raw/
 data/interim/
 data/processed/
-data/external/
+!data/external/
 .DS_Store
 .idea/
 .vscode/

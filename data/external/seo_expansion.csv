@@ -1,0 +1,740 @@
+anchor,expansion
+kimono,japanese clothing
+kimono,traditional clothing
+geisha,japanese culture
+samurai,japanese culture
+samurai,warrior character
+dragon,fantasy creature
+dragon,dragon model
+creature,fantasy creature
+creature,creature model
+model,3d model
+anime,anime character
+anime,anime model
+statue,statue model
+figurine,figurine model
+car,car model
+car,vehicle model
+truck,truck model
+motorcycle,motorcycle model
+airplane,aircraft model
+helicopter,helicopter model
+spaceship,spaceship model
+spaceship,sci-fi vehicle
+boat,boat model
+ship,ship model
+tank,military vehicle
+tank,tank model
+castle,castle model
+castle,medieval architecture
+house,house model
+house,architectural model
+building,building model
+building,architectural model
+temple,temple model
+temple,ancient architecture
+church,church model
+church,religious architecture
+sword,sword model
+sword,weapon model
+gun,gun model
+gun,weapon model
+rifle,weapon model
+axe,axe model
+axe,weapon model
+shield,shield model
+shield,armor model
+armor,armor model
+armor,medieval armor
+helmet,helmet model
+helmet,armor model
+tree,tree model
+tree,nature model
+flower,flower model
+flower,plant model
+rock,rock model
+rock,environment asset
+mountain,landscape model
+crystal,crystal model
+mushroom,mushroom model
+dog,dog model
+dog,animal model
+cat,cat model
+cat,animal model
+horse,horse model
+horse,animal model
+wolf,wolf model
+wolf,animal model
+bear,bear model
+eagle,bird model
+eagle,eagle model
+snake,snake model
+snake,reptile model
+fish,fish model
+fish,sea creature
+shark,shark model
+shark,sea creature
+whale,whale model
+whale,sea creature
+dinosaur,dinosaur model
+dinosaur,prehistoric creature
+phoenix,phoenix model
+phoenix,mythical creature
+griffin,griffin model
+griffin,mythical creature
+unicorn,unicorn model
+unicorn,mythical creature
+demon,demon model
+demon,fantasy creature
+goblin,goblin model
+goblin,fantasy creature
+orc,orc model
+orc,fantasy character
+elf,elf model
+elf,fantasy character
+dwarf,dwarf model
+dwarf,fantasy character
+troll,troll model
+troll,fantasy creature
+zombie,zombie model
+zombie,horror character
+skeleton,skeleton model
+skeleton,undead character
+vampire,vampire model
+vampire,horror character
+werewolf,werewolf model
+werewolf,horror character
+ghost,ghost model
+ghost,horror character
+skull,skull model
+crown,crown model
+crown,royal accessory
+ring,ring model
+ring,jewelry model
+necklace,necklace model
+necklace,jewelry model
+gem,gemstone model
+gem,jewelry model
+chair,chair model
+chair,furniture model
+table,table model
+table,furniture model
+sofa,sofa model
+sofa,furniture model
+bed,bed model
+bed,furniture model
+desk,desk model
+desk,furniture model
+lamp,lamp model
+lamp,lighting model
+shelf,shelf model
+shelf,furniture model
+cabinet,cabinet model
+cabinet,furniture model
+door,door model
+door,architectural element
+window,window model
+window,architectural element
+staircase,staircase model
+staircase,architectural element
+bridge,bridge model
+bridge,architectural model
+tower,tower model
+tower,architectural model
+robot,robot model
+robot,sci-fi character
+mech,mech model
+mech,sci-fi vehicle
+exoskeleton,exoskeleton model
+exoskeleton,sci-fi armor
+jetpack,jetpack model
+jetpack,sci-fi prop
+space station,space station model
+space station,sci-fi environment
+satellite,satellite model
+rocket,rocket model
+rocket,space vehicle
+potion,potion model
+potion,fantasy prop
+chest,treasure chest
+chest,prop model
+barrel,barrel model
+barrel,prop model
+book,book model
+book,prop model
+candle,candle model
+candle,prop model
+lantern,lantern model
+lantern,lighting prop
+torch,torch model
+campfire,campfire model
+campfire,environment prop
+guitar,guitar model
+guitar,musical instrument
+drum,drum model
+drum,musical instrument
+piano,piano model
+piano,musical instrument
+violin,violin model
+violin,musical instrument
+monitor,monitor model
+monitor,electronics model
+keyboard,keyboard model
+phone,phone model
+phone,electronics model
+camera,camera model
+camera,electronics model
+tent,tent model
+tent,camping prop
+flag,flag model
+fountain,fountain model
+fountain,architectural element
+windmill,windmill model
+lighthouse,lighthouse model
+lighthouse,architectural model
+drone,drone model
+drone,sci-fi prop
+wizard,wizard model
+wizard,fantasy character
+knight,knight model
+knight,medieval character
+warrior,warrior model
+warrior,character model
+princess,princess model
+princess,fantasy character
+pirate,pirate model
+pirate,character model
+ninja,ninja model
+ninja,character model
+cowboy,cowboy model
+cowboy,western character
+astronaut,astronaut model
+astronaut,sci-fi character
+soldier,soldier model
+soldier,military character
+archer,archer model
+archer,character model
+assassin,assassin model
+assassin,character model
+paladin,paladin model
+paladin,fantasy character
+necromancer,necromancer model
+necromancer,dark magic character
+sorcerer,sorcerer model
+sorcerer,magic character
+witch,witch model
+witch,magic character
+shaman,shaman model
+shaman,tribal character
+ranger,ranger model
+ranger,character model
+rogue,rogue model
+rogue,character model
+gladiator,gladiator model
+gladiator,roman character
+viking,viking model
+viking,norse character
+pharaoh,pharaoh model
+pharaoh,egyptian character
+angel,angel model
+angel,divine character
+fairy,fairy model
+fairy,fantasy creature
+mermaid,mermaid model
+mermaid,fantasy creature
+minotaur,minotaur model
+minotaur,mythical creature
+centaur,centaur model
+centaur,mythical creature
+hydra,hydra model
+hydra,mythical creature
+kraken,kraken model
+kraken,sea monster
+golem,golem model
+golem,fantasy construct
+gargoyle,gargoyle model
+gargoyle,gothic creature
+titan,titan model
+titan,mythical being
+cyclops,cyclops model
+cyclops,mythical creature
+medusa,medusa model
+medusa,mythical creature
+pegasus,pegasus model
+pegasus,mythical creature
+sphinx,sphinx model
+sphinx,mythical creature
+yeti,yeti model
+yeti,cryptid
+ogre,ogre model
+ogre,fantasy creature
+lion,lion model
+lion,animal model
+tiger,tiger model
+tiger,animal model
+fox,fox model
+fox,animal model
+deer,deer model
+deer,animal model
+rabbit,rabbit model
+rabbit,animal model
+owl,owl model
+owl,bird model
+parrot,parrot model
+parrot,bird model
+crow,crow model
+crow,bird model
+penguin,penguin model
+penguin,bird model
+flamingo,flamingo model
+flamingo,bird model
+swan,swan model
+swan,bird model
+peacock,peacock model
+peacock,bird model
+hawk,hawk model
+hawk,bird model
+falcon,falcon model
+falcon,bird model
+dolphin,dolphin model
+dolphin,marine animal
+octopus,octopus model
+octopus,sea creature
+jellyfish,jellyfish model
+jellyfish,sea creature
+turtle,turtle model
+turtle,reptile model
+crocodile,crocodile model
+crocodile,reptile model
+frog,frog model
+frog,amphibian model
+lobster,lobster model
+lobster,crustacean model
+crab,crab model
+crab,sea creature
+bee,bee model
+bee,insect model
+butterfly,butterfly model
+butterfly,insect model
+dragonfly,dragonfly model
+dragonfly,insect model
+spider,spider model
+spider,arachnid model
+scorpion,scorpion model
+scorpion,arachnid model
+elephant,elephant model
+elephant,animal model
+giraffe,giraffe model
+giraffe,animal model
+gorilla,gorilla model
+gorilla,animal model
+panda,panda model
+panda,animal model
+koala,koala model
+koala,animal model
+pig,pig model
+pig,animal model
+cow,cow model
+cow,animal model
+sheep,sheep model
+sheep,animal model
+goat,goat model
+goat,animal model
+camel,camel model
+camel,animal model
+sedan,sedan model
+sedan,car model
+suv,suv model
+suv,car model
+sports car,sports car model
+sports car,vehicle model
+race car,race car model
+race car,vehicle model
+bus,bus model
+bus,vehicle model
+ambulance,ambulance model
+ambulance,emergency vehicle
+fire truck,fire truck model
+fire truck,emergency vehicle
+police car,police car model
+police car,emergency vehicle
+tractor,tractor model
+tractor,farm vehicle
+bulldozer,bulldozer model
+bulldozer,construction vehicle
+excavator,excavator model
+excavator,construction vehicle
+forklift,forklift model
+forklift,industrial vehicle
+train,train model
+train,vehicle model
+locomotive,locomotive model
+locomotive,train model
+subway,subway model
+subway,urban vehicle
+fighter jet,fighter jet model
+fighter jet,military aircraft
+bomber,bomber model
+bomber,military aircraft
+biplane,biplane model
+biplane,vintage aircraft
+sailboat,sailboat model
+sailboat,watercraft model
+yacht,yacht model
+yacht,luxury vessel
+kayak,kayak model
+kayak,watercraft model
+jet ski,jet ski model
+jet ski,watercraft model
+aircraft carrier,aircraft carrier model
+aircraft carrier,military vessel
+battleship,battleship model
+battleship,military vessel
+pirate ship,pirate ship model
+pirate ship,sailing vessel
+gondola,gondola model
+gondola,watercraft model
+snowmobile,snowmobile model
+snowmobile,winter vehicle
+chariot,chariot model
+chariot,ancient vehicle
+ufo,ufo model
+ufo,sci-fi vehicle
+starfighter,starfighter model
+starfighter,sci-fi vehicle
+armchair,armchair model
+armchair,furniture model
+stool,stool model
+stool,furniture model
+bookshelf,bookshelf model
+bookshelf,furniture model
+wardrobe,wardrobe model
+wardrobe,furniture model
+dresser,dresser model
+dresser,furniture model
+nightstand,nightstand model
+nightstand,furniture model
+coffee table,coffee table model
+coffee table,furniture model
+chandelier,chandelier model
+chandelier,lighting model
+fireplace,fireplace model
+fireplace,interior element
+rug,rug model
+rug,interior decoration
+curtain,curtain model
+curtain,interior decoration
+bathtub,bathtub model
+bathtub,bathroom fixture
+toilet,toilet model
+toilet,bathroom fixture
+sink,sink model
+sink,fixture model
+oven,oven model
+oven,kitchen appliance
+refrigerator,refrigerator model
+refrigerator,kitchen appliance
+microwave,microwave model
+microwave,kitchen appliance
+blender,blender model
+blender,kitchen appliance
+coffee maker,coffee maker model
+coffee maker,kitchen appliance
+kettle,kettle model
+kettle,kitchen model
+pot,pot model
+pot,kitchenware model
+pan,pan model
+pan,kitchenware model
+plate,plate model
+plate,tableware model
+bowl,bowl model
+bowl,tableware model
+cup,cup model
+cup,tableware model
+goblet,goblet model
+goblet,medieval tableware
+vase,vase model
+vase,decoration model
+cake,cake model
+cake,food model
+pizza,pizza model
+pizza,food model
+burger,burger model
+burger,food model
+sushi,sushi model
+sushi,food model
+donut,donut model
+donut,food model
+apple,apple model
+apple,fruit model
+banana,banana model
+banana,fruit model
+pumpkin,pumpkin model
+pumpkin,vegetable model
+katana,katana model
+katana,japanese weapon
+rapier,rapier model
+rapier,sword model
+scimitar,scimitar model
+scimitar,sword model
+claymore,claymore model
+claymore,sword model
+crossbow,crossbow model
+crossbow,ranged weapon
+trident,trident model
+trident,polearm model
+shuriken,shuriken model
+shuriken,throwing weapon
+nunchaku,nunchaku model
+nunchaku,martial arts weapon
+scythe,scythe model
+scythe,blade weapon
+chainmail,chainmail model
+chainmail,armor model
+plate armor,plate armor model
+plate armor,medieval armor
+leather armor,leather armor model
+leather armor,light armor
+gauntlet,gauntlet model
+gauntlet,armor piece
+revolver,revolver model
+revolver,firearm model
+shotgun,shotgun model
+shotgun,firearm model
+sniper rifle,sniper rifle model
+sniper rifle,firearm model
+assault rifle,assault rifle model
+assault rifle,firearm model
+laser rifle,laser rifle model
+laser rifle,sci-fi weapon
+plasma gun,plasma gun model
+plasma gun,sci-fi weapon
+railgun,railgun model
+railgun,sci-fi weapon
+flamethrower,flamethrower model
+flamethrower,weapon model
+rocket launcher,rocket launcher model
+rocket launcher,heavy weapon
+rose,rose model
+rose,flower model
+sunflower,sunflower model
+sunflower,flower model
+tulip,tulip model
+tulip,flower model
+orchid,orchid model
+orchid,flower model
+lotus,lotus model
+lotus,flower model
+cherry blossom,cherry blossom model
+cherry blossom,japanese nature
+bonsai,bonsai model
+bonsai,japanese plant
+palm tree,palm tree model
+palm tree,tropical tree
+oak tree,oak tree model
+oak tree,tree model
+pine tree,pine tree model
+pine tree,tree model
+willow tree,willow tree model
+willow tree,tree model
+bamboo,bamboo model
+bamboo,asian plant
+boulder,boulder model
+boulder,environment asset
+cliff,cliff model
+cliff,landscape element
+canyon,canyon model
+canyon,landscape element
+cave,cave model
+cave,environment model
+volcano,volcano model
+volcano,landscape model
+glacier,glacier model
+glacier,landscape model
+waterfall,waterfall model
+waterfall,nature scene
+island,island model
+island,landscape model
+diamond,diamond model
+diamond,gemstone model
+ruby,ruby model
+ruby,gemstone model
+sapphire,sapphire model
+sapphire,gemstone model
+emerald,emerald model
+emerald,gemstone model
+jade,jade model
+jade,gemstone model
+obsidian,obsidian model
+obsidian,mineral model
+cottage,cottage model
+cottage,residential building
+cabin,cabin model
+cabin,residential building
+villa,villa model
+villa,residential building
+mansion,mansion model
+mansion,residential building
+palace,palace model
+palace,royal architecture
+fortress,fortress model
+fortress,military architecture
+pyramid,pyramid model
+pyramid,ancient architecture
+shrine,shrine model
+shrine,religious architecture
+monastery,monastery model
+monastery,religious architecture
+pagoda,pagoda model
+pagoda,asian architecture
+mosque,mosque model
+mosque,religious architecture
+colosseum,colosseum model
+colosseum,ancient architecture
+amphitheater,amphitheater model
+amphitheater,ancient architecture
+museum,museum model
+museum,public building
+library,library model
+library,public building
+prison,prison model
+prison,building model
+tavern,tavern model
+tavern,medieval building
+blacksmith,blacksmith model
+blacksmith,medieval building
+market stall,market stall model
+market stall,medieval prop
+warehouse,warehouse model
+warehouse,industrial building
+barn,barn model
+barn,farm building
+mill,mill model
+mill,medieval building
+mine entrance,mine entrance model
+mine entrance,environment model
+dock,dock model
+dock,waterfront structure
+pier,pier model
+pier,waterfront structure
+factory,factory model
+factory,industrial building
+power plant,power plant model
+power plant,industrial building
+cemetery,cemetery model
+cemetery,environment scene
+graveyard,graveyard model
+graveyard,environment scene
+labyrinth,labyrinth model
+labyrinth,dungeon element
+throne room,throne room model
+throne room,interior scene
+treasure room,treasure room model
+treasure room,dungeon scene
+wizard tower,wizard tower model
+wizard tower,fantasy architecture
+dragon lair,dragon lair model
+dragon lair,fantasy environment
+underwater city,underwater city model
+underwater city,fantasy environment
+floating island,floating island model
+floating island,fantasy landscape
+sky castle,sky castle model
+sky castle,fantasy architecture
+cyberpunk city,cyberpunk city model
+cyberpunk city,sci-fi environment
+portal,portal model
+portal,fantasy prop
+magic circle,magic circle model
+magic circle,fantasy prop
+rune stone,rune stone model
+rune stone,fantasy prop
+spell book,spell book model
+spell book,fantasy prop
+crystal ball,crystal ball model
+crystal ball,fantasy prop
+holy grail,holy grail model
+holy grail,legendary artifact
+excalibur,excalibur model
+excalibur,legendary weapon
+wrench,wrench model
+wrench,tool model
+screwdriver,screwdriver model
+screwdriver,tool model
+drill,drill model
+drill,power tool
+saw,saw model
+saw,tool model
+anvil,anvil model
+anvil,blacksmith tool
+forge,forge model
+forge,blacksmith equipment
+3d printer,3d printer model
+3d printer,machine model
+laser cutter,laser cutter model
+laser cutter,machine model
+cnc machine,cnc machine model
+cnc machine,industrial machine
+saxophone,saxophone model
+saxophone,musical instrument
+trumpet,trumpet model
+trumpet,musical instrument
+flute,flute model
+flute,musical instrument
+harp,harp model
+harp,musical instrument
+cello,cello model
+cello,musical instrument
+electric guitar,electric guitar model
+electric guitar,musical instrument
+typewriter,typewriter model
+typewriter,vintage prop
+calculator,calculator model
+calculator,electronics model
+server rack,server rack model
+server rack,technology prop
+circuit board,circuit board model
+circuit board,electronics component
+android,android model
+android,sci-fi character
+cyborg,cyborg model
+cyborg,sci-fi character
+automaton,automaton model
+automaton,mechanical construct
+combat drone,combat drone model
+combat drone,military drone
+sentry turret,sentry turret model
+sentry turret,defense weapon
+shield generator,shield generator model
+shield generator,sci-fi device
+holographic display,holographic display model
+holographic display,sci-fi prop
+teleporter,teleporter model
+teleporter,sci-fi device
+cryopod,cryopod model
+cryopod,sci-fi prop
+cybernetic arm,cybernetic arm model
+cybernetic arm,sci-fi prosthetic
+cybernetic eye,cybernetic eye model
+cybernetic eye,sci-fi implant
+doll,doll model
+doll,toy model
+action figure,action figure model
+action figure,toy model
+puppet,puppet model
+puppet,toy model
+dice,dice model
+dice,game prop
+puzzle,puzzle model
+puzzle,game prop
+medal,medal model
+medal,award model
+wreath,wreath model
+wreath,decoration model
+tombstone,tombstone model
+tombstone,cemetery prop
+altar,altar model
+altar,religious prop
+totem pole,totem pole model
+totem pole,cultural artifact
